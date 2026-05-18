@@ -42,19 +42,19 @@ e1→e2→e3 序列确认了各组件的贡献：
 
 ### 1. 训练与验证 Loss
 
-![Loss 曲线](outputs/figures/comparison_loss.png)
+![Loss 曲线](figures/comparison_loss.png)
 
 ### 2. 训练与验证准确率
 
-![准确率曲线](outputs/figures/comparison_accuracy.png)
+![准确率曲线](figures/comparison_accuracy.png)
 
 ### 3. 验证准确率全景对比
 
-![Val 准确率](outputs/figures/val_accuracy_all.png)
+![Val 准确率](figures/val_accuracy_all.png)
 
 ### 4. 最佳验证准确率排名
 
-![排名柱状图](outputs/figures/best_val_acc_bar.png)
+![排名柱状图](figures/best_val_acc_bar.png)
 
 ## 实验配置
 
