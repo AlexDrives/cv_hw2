@@ -1,0 +1,153 @@
+experiments:
+  e1_baseline:
+    seed: 42
+    data:
+      use_augmentation: false
+    model:
+      name: baseline
+      use_bn: false
+      width: 2.0
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+
+  e2_baseline_bn:
+    seed: 42
+    data:
+      use_augmentation: false
+    model:
+      name: baseline
+      use_bn: true
+      width: 2.0
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+
+  e3_baseline_aug:
+    seed: 42
+    data:
+      use_augmentation: true
+    model:
+      name: baseline
+      use_bn: true
+      width: 2.0
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+
+  e4_resnet:
+    seed: 42
+    data:
+      use_augmentation: true
+    model:
+      name: resnet34
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+
+  e5_resnet_se:
+    seed: 42
+    data:
+      use_augmentation: true
+    model:
+      name: seresnet34
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+
+  e6_wrn:
+    seed: 42
+    data:
+      use_augmentation: true
+      use_cutout: true
+    model:
+      name: wrn
+      depth: 28
+      widen_factor: 10
+      dropout: 0.3
+    training:
+      epochs: 150
+      batch_size: 512
+      optimizer: sgd
+      lr: 0.1
+      momentum: 0.9
+      nesterov: true
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+ 
+  e7_resnet50:
+    seed: 42
+    data:
+      use_augmentation: true
+    model:
+      name: resnet50
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+
+  e8_seresnet50:
+    seed: 42
+    data:
+      use_augmentation: true
+    model:
+      name: seresnet50
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+
+  e9_densenet121:
+    seed: 42
+    data:
+      use_augmentation: true
+    model:
+      name: densenet121
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
+
+  e10_densenet169:
+    seed: 42
+    data:
+      use_augmentation: true
+    model:
+      name: densenet169
+    training:
+      epochs: 100
+      batch_size: 512
+      lr: 0.001
+      weight_decay: 0.0005
+      num_workers: 8
+      use_amp: true
